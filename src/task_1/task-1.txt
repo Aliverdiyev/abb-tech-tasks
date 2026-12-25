@@ -1,0 +1,4 @@
+1. Declare an int primitive variable and an Integer wrapper variable.
+2. Assign the int value to the Integer variable (autoboxing).
+3. Declare another Integer wrapper variable and assign it a value.
+4. Assign the Integer value to an int variable (unboxing).
