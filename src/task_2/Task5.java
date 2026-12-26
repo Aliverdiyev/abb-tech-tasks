@@ -1,18 +1,18 @@
-package homework2;
+package task_2;
 
 import java.util.Scanner;
 
-public class Task5 {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+class Task5 {
+    void main() {
+        Scanner scanner = new Scanner(System.in);
 
         System.out.print("Enter your age: ");
-        int age = sc.nextInt();
+        int age = scanner.nextInt();
 
         System.out.print("Enter your gender (M or F): ");
-        char gender = sc.next().toUpperCase().charAt(0);
+        char gender = scanner.next().toUpperCase().charAt(0);
 
-        sc.close();
+        scanner.close();
 
         if (age < 18) {
             System.out.println("Access denied");
