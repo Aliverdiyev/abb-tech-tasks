@@ -1,9 +1,9 @@
-package homework2;
+package task_2;
 
 import java.util.Scanner;
 
-public class Task8 {
-    public static void main(String[] args) {
+class Task8 {
+    void main() {
         int f, n, x, digit;
         int sum = 0;
 
@@ -13,7 +13,6 @@ public class Task8 {
         sc.close();
 
         int original = n; // Keep the original number for comparison
-
 
         while (n > 0) {
             digit = n % 10;

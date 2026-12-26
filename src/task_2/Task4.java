@@ -1,9 +1,9 @@
-package homework2;
+package task_2;
 
 import java.util.Scanner;
 
-public class Task4 {
-    public static void main(String[] args) {
+class Task4 {
+    void main() {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter a number: ");
 

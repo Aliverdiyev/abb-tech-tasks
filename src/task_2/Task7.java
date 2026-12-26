@@ -1,9 +1,9 @@
-package homework2;
+package task_2;
 
 import java.util.Scanner;
 
-public class Task7 {
-    public static void main(String[] args) {
+class Task7 {
+    void main() {
         int f, n, x, y;
 // f = n*(n-1)*(n-2)*...*1;
 // x = 1, 2, 3, 4 --> x++;
