@@ -1,10 +1,9 @@
-package homework3;
+package task_3;
 
-import java.lang.reflect.Array;
 import java.util.Arrays;
 
 public class Task1 {
-    public static void main(String[] args) {
+    static void main(String[] args) {
         int[] massive = new int[]{1, 43, 87, -37, 55};
         int smallest = massive[0];
         int largest = massive[0];
