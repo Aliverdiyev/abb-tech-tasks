@@ -1,9 +1,9 @@
-package homework3;
+package task_3;
 
 import java.util.Scanner;
 
 public class Task6 {
-    public static void main(String[] args) {
+    static void main() {
         Scanner input = new Scanner(System.in);
         System.out.print("Enter a word: ");
         String word = input.nextLine();
